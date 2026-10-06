@@ -82,7 +82,7 @@ params:
   ShowPageNums: true
   ShowToc: true
   # comments: false
-  images: ["images/papermod-cover.png"]
+  images: ["images/mypic.jpg"]
 
   profileMode:
     enabled: false
@@ -99,6 +99,7 @@ params:
 
   homeInfoParams:
     Title: "Hi, I'm Mridul"
+    imageUrl: "images/mypic.jpg"
     Content: |
       Hello world! This is my tiny space on the World Wide Web.  
       This is a collection of my notes, thoughts and learnings. I'm trying to connect the dots of my life here.
