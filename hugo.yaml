@@ -30,6 +30,9 @@ languages:
       series: series
     menu:
       main:
+        - name: Subscribe
+          url: https://mridulpm.substack.com
+          weight: 40
         - name: About
           url: about
           weight: 1
@@ -81,7 +84,7 @@ params:
   ShowAllPagesInArchive: true
   ShowPageNums: true
   ShowToc: true
-  # comments: false
+  comments: true
   images: ["images/mypic.jpg"]
 
   profileMode:
@@ -102,7 +105,8 @@ params:
     imageUrl: "images/mypic.jpg"
     Content: |
       Hello world! This is my tiny space on the World Wide Web.  
-      This is a collection of my notes, thoughts and learnings. I'm trying to connect the dots of my life here.
+      This is a collection of my notes, thoughts and learnings. I'm trying to connect the dots of my life here.  
+      To get notified on posts and receive my newsletters, subscribe to my Substack [here](https://mridulpm.substack.com/).
       
   socialIcons:
     - name: github
@@ -111,6 +115,8 @@ params:
       url: "https://linkedin.com/in/mridulpm"
     - name: rss
       url: "/index.xml"
+    - name: substack
+      url: "https://mridulpm.substack.com/"
     
 
   label:
